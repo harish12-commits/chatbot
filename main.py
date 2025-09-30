@@ -14,7 +14,7 @@ def build_chatbot():
     # Initialize Perplexity model
     llm = ChatPerplexity(
         model="sonar",
-        temperature=0.7,
+        temperature=0.1,
         pplx_api_key=os.getenv("PPLX_API_KEY"),
     )
 

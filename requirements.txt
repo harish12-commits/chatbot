@@ -1,0 +1,8 @@
+nltk
+scikit-learn
+numpy
+requests
+ChatPerplexity
+ChatModel
+ChatPromptTemplate
+LLMChain

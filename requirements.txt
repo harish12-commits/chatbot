@@ -6,3 +6,4 @@ ChatPerplexity
 ChatModel
 ChatPromptTemplate
 LLMChain
+streamlit
